@@ -1,6 +1,7 @@
 <div align="center">
   <a href="https://tryvarent.tech"><img src="assets/varent-banner.jpg" alt="Varent — Evidence Before Intelligence. Visit tryvarent.tech" width="100%" /></a>
   <p>Read-only on-chain evidence infrastructure for autonomous systems and AI agents.</p>
+  <p><strong>Contract address</strong><br/><code>0x462a98450181ce2b9928573c5e5c8afe78153c30</code></p>
   <p><a href="https://tryvarent.tech">tryvarent.tech</a> · <a href="https://x.com/TryVarent">X / @TryVarent</a> · <a href="https://github.com/tryvarent/veritas">Core repository</a> · <a href="https://github.com/tryvarent/veritas/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
 </div>
 
