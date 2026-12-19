@@ -1,9 +1,7 @@
 <div align="center">
-  <img src="assets/varent-logo.webp" alt="Varent" width="128" />
-  <h1>Varent</h1>
-  <p><strong>Evidence Before Intelligence.</strong></p>
+  <a href="https://tryvarent.tech"><img src="assets/varent-banner.jpg" alt="Varent — Evidence Before Intelligence. Visit tryvarent.tech" width="100%" /></a>
   <p>Read-only on-chain evidence infrastructure for autonomous systems and AI agents.</p>
-  <p><a href="https://tryvarent.tech">Website</a> · <a href="https://x.com/TryVarent">X / @TryVarent</a> · <a href="https://github.com/tryvarent/veritas">Core repository</a> · <a href="https://github.com/tryvarent/veritas/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
+  <p><a href="https://tryvarent.tech">tryvarent.tech</a> · <a href="https://x.com/TryVarent">X / @TryVarent</a> · <a href="https://github.com/tryvarent/veritas">Core repository</a> · <a href="https://github.com/tryvarent/veritas/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
 </div>
 
 ---
